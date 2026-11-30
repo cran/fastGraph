@@ -40,7 +40,7 @@ The maximum x-value to be graphed.
   \item{xtic}{
 Logical or a vector of numbers.
 If \code{xtic} is \code{TRUE} (default), then the numbers on the x-axis include the median and \code{xshade}.
-If \code{xtic} is \code{TRUE}, then the default numbers from \code{\link[graphics]{plot}} are listed on the x-axis.
+If \code{xtic} is \code{FALSE}, then the default numbers from \code{\link[graphics]{plot}} are listed on the x-axis.
 If \code{xtic} is a vector of numbers, then these numbers are listed on the x-axis.
 }
   \item{digits.prob}{

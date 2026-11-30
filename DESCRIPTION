@@ -1,15 +1,19 @@
 Package: fastGraph
 Type: Package
 Title: Fast Drawing and Shading of Graphs of Statistical Distributions
-Version: 2.1
-Author: Steven T. Garren
-Maintainer: Steven T. Garren <garrenst@jmu.edu>
-Date: 2019-07-23
-Packaged: 2019-07-23 14:45:57 UTC; garrenst
+Version: 2.2
+Authors@R: person(given = c("Steven", "T."),
+                    family = "Garren",
+                    role = c("aut", "cre"),
+                    email = "GARRENST@JMU.EDU")
+Maintainer: Steven T. Garren <GARRENST@JMU.EDU>
+Date: 2026-11-30
+Packaged: 2026-11-30 20:42:37 UTC; garrenst
 Description: Provides functionality to produce graphs of probability density functions and cumulative distribution functions with few keystrokes, allows shading under the curve of the probability density function to illustrate concepts such as p-values and critical values, and fits a simple linear regression line on a scatter plot with the equation as the main title.
 License: GPL-3
 Depends: R (>= 2.0)
 Suggests: jmuOutlier
 NeedsCompilation: no
+Author: Steven T. Garren [aut, cre]
 Repository: CRAN
-Date/Publication: 2019-07-23 15:22:04 UTC
+Date/Publication: 2026-11-30 21:10:02 UTC

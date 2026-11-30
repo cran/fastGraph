@@ -1,5 +1,6 @@
 \name{fastGraph-package}
 \alias{fastGraph}
+\alias{fastGraph-package}
 \docType{package}
 \title{Fast Drawing and Shading of Graphs of Statistical Distributions
 }
